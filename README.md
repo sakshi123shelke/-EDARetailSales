@@ -64,4 +64,4 @@ The project includes various visualizations such as:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/sakshi123shelke/EDARetailSales.git
+git clone https://github.com/sakshi123shelke/-EDARetailSales.git
